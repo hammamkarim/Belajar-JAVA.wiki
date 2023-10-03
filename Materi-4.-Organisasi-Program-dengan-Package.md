@@ -5,6 +5,7 @@ Dalam bahasa pemrograman Java, sebuah "package" adalah cara untuk mengelompokkan
  
 ### Deklarasi Package
 `package com.contoh;`
+
 Package dideklarasikan di bagian atas file Java dengan pernyataan package. Misalnya, jika Anda ingin membuat sebuah package bernama "com.contoh", maka Anda akan memiliki bisa dideklarasi seperti contoh tersebut.
 
 ### Implementasi
@@ -27,6 +28,7 @@ public class Main
 
 ## Organisasi Program (Dokumentasi)
  
+MENYUSUL...
 
 
 
